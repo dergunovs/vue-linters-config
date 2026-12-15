@@ -9,6 +9,7 @@ function parser(vueParser, tsParser, pathToDir) {
         parserOptions: {
           project: ['./tsconfig.json', './tsconfig.node.json'],
           tsconfigRootDir: dirname,
+          extraFileExtensions: ['.vue'],
         },
       },
     },
